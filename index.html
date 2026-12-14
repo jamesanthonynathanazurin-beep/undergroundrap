@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="An educational digital exhibit tracing underground rap from independent hip-hop to the SoundCloud and internet-driven scenes of today.">
+<title>UNDERGROUND // The Evolution of Rap</title>
+<style>
+:root{--bg:#f4f1e9;--panel:#fffdf8;--panel2:#ece8df;--ink:#202020;--muted:#66635f;--lime:#b33a2f;--pink:#315b79;--line:#c9c2b7}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.7}
+a{color:#245b7a;text-underline-offset:3px}a:hover{color:#a33129}
+header{min-height:72vh;padding:24px clamp(22px,7vw,100px) 52px;display:flex;flex-direction:column;justify-content:space-between;background:#e8e2d7;border-bottom:2px solid var(--ink)}
+nav{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap;border-bottom:1px solid #bcb4a8;padding-bottom:14px}.brand{font-weight:900;letter-spacing:.08em;font-size:.95rem}.brand span{color:var(--lime)}nav a{font-size:.8rem;text-decoration:none;color:#444;margin-left:16px;font-weight:700}
+.kicker{color:#a33129;font-size:.75rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
+h1{font-family:Arial,Helvetica,sans-serif;font-size:clamp(3rem,8vw,7rem);line-height:.95;letter-spacing:-.065em;margin:24px 0;max-width:950px;text-transform:uppercase}
+h1 em{font-style:normal;color:#a33129}.hero-copy{font-size:clamp(1rem,1.7vw,1.2rem);color:#494642;max-width:680px}
+.hero-bottom{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;margin-top:42px}.scroll{color:#555;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase}
+main{max-width:1050px;margin:auto;padding:0 26px}section{padding:72px 0;border-bottom:1px solid var(--line)}.section-head{display:flex;align-items:baseline;gap:15px;margin-bottom:24px}.num{font-size:.78rem;color:#a33129;font-weight:800;letter-spacing:.1em}h2{font-size:clamp(1.9rem,4vw,3.25rem);line-height:1.08;letter-spacing:-.045em;margin:0}h3{margin:0 0 9px;font-size:1.22rem}p{color:#45423e;margin:0 0 15px}.lead{font-size:1.08rem;max-width:850px;color:#302e2b}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:25px}.card{background:var(--panel);border:1px solid var(--line);padding:21px;border-radius:3px}.card small,.tag{color:#a33129;font-size:.7rem;letter-spacing:.09em;text-transform:uppercase;font-weight:800}.card p:last-child{margin-bottom:0}
+.timeline{position:relative;margin-top:30px}.era{display:grid;grid-template-columns:155px 1fr;gap:22px;padding:23px 0;border-top:1px solid var(--line)}.era-year{font-size:1.05rem;color:#a33129;font-weight:800}.era h3{font-size:1.3rem}
+.artist-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:25px}.artist{background:#fffdf8;border:1px solid var(--line);border-radius:3px;padding:18px;min-height:165px}.artist h3{font-size:1.1rem}.artist .tag{color:#315b79}
+.callout{border-left:4px solid #a33129;padding:18px 21px;background:#eae5dc;margin:24px 0}.callout strong{color:#a33129}
+.ethnic{background:#eae5dc;border:1px solid #c5bdb1;border-radius:3px;padding:clamp(22px,4vw,38px);margin-top:24px}.ethnic h3{font-size:1.45rem}.ethnic p{max-width:900px}
+.questions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:20px}.question{padding:16px;background:#fffdf8;border:1px solid var(--line);border-radius:3px;color:#34312d}
+.sources li{margin:0 0 12px;color:#45423e}.sources a{font-weight:700}
+footer{padding:36px 26px;text-align:center;color:#625e58;font-size:.8rem}button{border:1px solid #a33129;background:#a33129;color:white;padding:11px 16px;border-radius:2px;font-weight:700;cursor:pointer}button:hover{background:#812820}
+@media(max-width:760px){nav div:last-child{display:none}.grid,.artist-grid,.questions{grid-template-columns:1fr}.era{grid-template-columns:1fr;gap:5px}header{min-height:68vh}.hero-bottom{align-items:start}}
+</style>
+</head>
+<body>
+<header id="top">
+<nav><div class="brand">UNDERGROUND<span>//</span></div><div><a href="#history">HISTORY</a><a href="#artists">ARTISTS</a><a href="#ethnic-studies">ETHNIC STUDIES</a><a href="#sources">SOURCES</a></div></nav>
+<div>
+<div class="kicker">A student research project · Hip-hop / Internet culture / Independence</div>
+<h1>THE<br>HISTORY OF<br><em>UNDERGROUND</em><br>RAP.</h1>
+<p class="hero-copy">From the early days of independent hip-hop to the SoundCloud generation, this project looks at how underground rap changed and why online music platforms matter.</p>
+</div>
+<div class="hero-bottom"><div class="scroll">Scroll to explore ↓</div><button onclick="document.querySelector('#history').scrollIntoView({behavior:'smooth'})">EXPLORE THE HISTORY</button></div>
+</header>
+<main>
+<section id="history">
+<div class="section-head"><span class="num">01 / CONTEXT</span><h2>What is underground rap?</h2></div>
+<p class="lead">“Underground rap” is not one sound or one generation. It usually describes hip-hop that exists outside the mainstream music industry or alongside it. Artists often build an audience through local scenes, independent releases, online communities, and sounds that are different from what is popular on the radio.</p>
+<div class="grid">
+<div class="card"><small>Important distinction</small><h3>It did not begin with SoundCloud.</h3><p>Hip-hop began in the Bronx in the 1970s. Independent and underground rap existed long before streaming. Artists built audiences through live shows, mixtapes, college radio, independent labels, and word of mouth.</p></div>
+<div class="card"><small>What changed online</small><h3>Access became easier.</h3><p>Platforms like Myspace and SoundCloud made it easier for artists to upload music and reach listeners without first signing a traditional record deal. This opened some doors, although promotion, money, and visibility still mattered.</p></div>
+</div>
+</section>
+<section>
+<div class="section-head"><span class="num">02 / TIMELINE</span><h2>From local scenes to internet scenes</h2></div>
+<div class="timeline">
+<div class="era"><div class="era-year">1970s to 2000s</div><div><h3>Independent roots</h3><p>Underground hip-hop developed alongside mainstream rap. Artists built audiences through community networks, independent labels, mixtapes, performances, and alternative radio. This history includes many different regions and styles, not just one movement.</p></div></div>
+<div class="era"><div class="era-year">Late 2000s to 2010s</div><div><h3>The internet changes distribution</h3><p>Myspace, YouTube, DatPiff, and SoundCloud helped artists share music directly with listeners. The internet also connected regional scenes. Sounds like cloud rap and plugg influenced many of the artists who came later.</p></div></div>
+<div class="era"><div class="era-year">2018 to 2021</div><div><h3>A younger SoundCloud generation</h3><p>Artists such as Ka$hdami and BabySantana became part of a youth-driven wave. Songs spread through reposts, collaborations, online communities, and videos on social media. Artists did not have to depend only on radio or record labels to get noticed.</p></div></div>
+<div class="era"><div class="era-year">2020s to today</div><div><h3>Many undergrounds at once</h3><p>The scene grew into different styles, including pluggnb, rage, and the return of jerk music. SoundCloud is still part of the story, but TikTok, YouTube, Discord, streaming services, and producers also help people discover new artists.</p></div></div>
+</div>
+</section>
+<section id="artists">
+<div class="section-head"><span class="num">03 / ARTISTS</span><h2>Artists who shaped the newer wave</h2></div>
+<p class="lead">These artists are not all in the same group, and they do not all make the same kind of rap. Their careers show how artists and online communities can influence each other.</p>
+<div class="artist-grid">
+<div class="artist"><div class="tag">Early 2020s · Rage wave</div><h3>BabySantana</h3><p>His song “Antisocial,” made with Slump6s and producer Maajins, became an important track in the younger SoundCloud rap scene. BabySantana described its sound as “moshpit rage.”</p></div>
+<div class="artist"><div class="tag">Early 2020s · Internet rap</div><h3>Ka$hdami</h3><p>He gained attention online as a young rapper. His rise showed how artists could record music at home and use online platforms to find an audience.</p></div>
+<div class="artist"><div class="tag">Early 2020s · Rage / online scene</div><h3>Slump6s</h3><p>Collaborated with BabySantana on “Antisocial.” The track helped bring an energetic sound, with distorted production and a moshpit feel, to a wider online audience.</p></div>
+<div class="artist"><div class="tag">Late 2010s to 2020s · Pluggnb</div><h3>Summrs</h3><p>A key figure in the Slayworld scene and the growth of pluggnb. The style combines plugg drums with melodic vocals influenced by R&amp;B.</p></div>
+<div class="artist"><div class="tag">Late 2010s to 2020s · Pluggnb</div><h3>Autumn!</h3><p>Helped develop and popularize pluggnb alongside artists such as Summrs. His melodic approach influenced younger artists and online rap communities.</p></div>
+<div class="artist"><div class="tag">2020s · Jerk revival</div><h3>Xaviersobased</h3><p>He is associated with the return of jerk music, which uses energetic rhythms, sharp snares, and chopped up flows. The sound spread through online communities and collaborations.</p></div>
+<div class="artist"><div class="tag">2020s · New internet wave</div><h3>Che</h3><p>He is part of a newer generation experimenting with rage and other sounds that grew online. His music shows how quickly styles can change and mix together.</p></div>
+<div class="artist"><div class="tag">2020s · New internet wave</div><h3>Nettspend</h3><p>He gained recognition through online attention and became a familiar name in the newer underground scene. His rise shows how snippets, reposts, and social media can help an artist gain momentum.</p></div>
+<div class="artist"><div class="tag">A wider network</div><h3>Producers &amp; collectives</h3><p>Maajins, Slayworld, Surf Gang, 1c34, and many independent producers and online communities helped connect artists and develop sounds. Underground history is collaborative.</p></div>
+</div>
+<div class="callout"><strong>About “Antisocial”:</strong> The original track is associated with BabySantana, Slump6s, and producer Maajins. Ka$hdami was part of the same wider emerging generation, but should not be listed as an original “Antisocial” performer. That distinction keeps the history accurate.</div>
+</section>
+<section id="ethnic-studies">
+<div class="section-head"><span class="num">04 / ETHNIC STUDIES</span><h2>Who gets to make, and own, the music?</h2></div>
+<p class="lead">Underground rap connects to Ethnic Studies because it brings up questions about culture, representation, access to opportunities, and who has power in the music industry.</p>
+<div class="ethnic">
+<h3>Independent platforms can shift power toward artists.</h3>
+<p>Hip-hop grew from Black and Latino communities in the Bronx, where young people used music, dance, DJing, and creative expression to tell their stories and build community. As rap became a major business, large corporations and major labels gained influence over distribution, marketing, contracts, and which artists received mainstream attention.</p>
+<p>SoundCloud gave artists another way to share their music. They could upload songs, find listeners, work with other artists, and develop their sound without signing a traditional record deal. This gave some young artists more control over how they presented themselves and connected them directly with fans.</p>
+<p>This matters in Ethnic Studies because it connects to <strong>cultural ownership and representation</strong>. Communities should have the opportunity to tell their own stories and benefit from the culture they create. Independent music platforms can make that easier.</p>
+<p>However, it is important not to oversimplify the issue. It would be inaccurate to say every major label is owned by white people or that independent platforms automatically make artists financially independent. Hip-hop labels have also been founded by Black entrepreneurs and artists. Major labels, independent labels, distributors, and streaming platforms have complicated ownership structures. Artists can still have a harder time getting promotion, funding, fair contracts, and connections in the industry.</p>
+</div>
+<div class="grid">
+<div class="card"><small>Connection 1</small><h3>Access &amp; opportunity</h3><p>Uploading music online can reduce the need for approval from traditional gatekeepers. A teenager with a microphone, recording software, and an internet connection may be able to find an audience.</p></div>
+<div class="card"><small>Connection 2</small><h3>Representation</h3><p>Artists can express their identities, experiences, humor, fashion, language, and local cultures in ways that may not fit mainstream expectations.</p></div>
+<div class="card"><small>Connection 3</small><h3>Ownership &amp; economics</h3><p>Releasing music independently can give artists more control. They still need to understand music rights, royalties, agreements, and who makes money when a song becomes popular.</p></div>
+<div class="card"><small>Connection 4</small><h3>Community &amp; collaboration</h3><p>Producers, repost pages, group chats, collectives, and fans all help build a scene. Artists often grow through these connections instead of doing everything alone.</p></div>
+</div>
+<div class="callout"><strong>Ethnic Studies takeaway:</strong> The story is not simply “SoundCloud replaced record labels.” It is about how technology can open new paths for cultural expression while larger questions of ownership, inequality, and who profits from hip-hop remain.</div>
+<h3 style="margin-top:35px">Questions to think about</h3>
+<div class="questions">
+<div class="question">When artists can upload music themselves, who gets to decide what becomes popular?</div>
+<div class="question">Does having a large online audience mean an artist has control over their music?</div>
+<div class="question">How can artists protect their creative work while reaching a bigger audience?</div>
+<div class="question">Who benefits financially when music created in a community becomes mainstream?</div>
+</div>
+</section>
+<section id="sources">
+<div class="section-head"><span class="num">05 / SOURCES</span><h2>Explore the research</h2></div>
+<p>These sources informed the timeline, artist background, and discussion of independent hip-hop. They are included so readers can check the information and explore further.</p>
+<ol class="sources">
+<li><a href="https://ourgenerationmusic.com/exclusive/babysantana-interview-14-year-old-phenom-is-penning-his-story-his-way/" target="_blank" rel="noopener">Our Generation Music ,  BabySantana interview</a>. Includes BabySantana discussing how “Antisocial” came together and describing its sound.</li>
+<li><a href="https://stories.complex.com/rap-new-underground/19/" target="_blank" rel="noopener">Complex ,  “SoundCloud Rap Didn’t Die. It Reinvented Itself.”</a> Discusses Slayworld, Summrs, Autumn!, pluggnb, and the newer underground.</li>
+<li><a href="https://stories.complex.com/rap-new-underground/11/" target="_blank" rel="noopener">Complex ,  The new generation of underground rap</a>. Covers young artists, low barriers to recording, and the role of TikTok.</li>
+<li><a href="https://www.xxlmag.com/kashdami-interview-the-break/" target="_blank" rel="noopener">XXL ,  The Break Presents: Ka$hdami</a>. Background on Ka$hdami’s early recording and online rise.</li>
+<li><a href="https://link.springer.com/chapter/10.1007/978-3-030-02481-9_4" target="_blank" rel="noopener">Springer ,  The Changing Nature of Hip-Hop’s Indie Movement</a>. Academic discussion of independent hip-hop and the relationship between independence and commercialization.</li>
+<li><a href="https://link.springer.com/chapter/10.1007/978-3-030-02481-9_3" target="_blank" rel="noopener">Springer ,  Hip-Hop’s Claim of Economic Exploitation</a>. Discusses major-label contracts and economic power in the music industry.</li>
+<li><a href="https://www.cornellsun.com/article/2026/01/o-k-is-the-hardest-i-swear-to-god-trap-s-migration-from-soundcloud" target="_blank" rel="noopener">The Cornell Daily Sun ,  Trap’s Migration from SoundCloud</a>. Explores the way online rap scenes have spread across platforms.</li>
+</ol>
+<p class="tag">Created as a student research project. These music scenes overlap and continue to change.</p>
+</section>
+</main>
+<footer><div class="brand">UNDERGROUND<span>//</span></div><p>A look at how music, technology, and culture connect.</p><a href="#top">Back to top ↑</a></footer>
+</body>
+</html>
